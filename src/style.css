@@ -42,3 +42,113 @@ h1, h2, h3, h4, h5, h6 {
   isolation: isolate;
 }
 /* CSS RESET */
+
+/* dialog and form style */
+::backdrop {
+  background-color: RGB(0, 0, 0, 0.8);
+  opacity: 0.75;
+}
+
+dialog {
+  margin: auto;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background-color: rgb(255, 255, 255, 0.8);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+input, select {
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #E5E7EB;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding-left: 0.5rem;
+}
+
+.task_card input {
+  margin: 0;
+  padding: 0;
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+select {
+  padding: 0.3rem;
+}
+
+.input-title {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #464646; 
+}
+
+form>h2 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+button[type="submit"] {
+  margin: 1rem 0 0 0;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border:1px solid blue;
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.2);
+}
+/* dialog and form style */
+
+#container {
+  min-height: 100vh;
+  background: #22C1C3;
+  background: linear-gradient(0deg,rgba(34, 193, 195, 1) 0%, rgba(253, 187, 45, 1) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#weather_card {
+  min-height: 20rem;
+  min-width: 30rem;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.2);
+  position: relative;
+  padding: 2rem;
+}
+
+#weather_info {
+  display: grid;
+  grid-template-rows: 1fr 2fr 1fr 1fr ;
+}
+
+#location_info {
+  font-size: 1.7rem;
+}
+
+#temp_info {
+  font-size: 3rem;
+}
+
+#condition_info {
+  font-size: 1.2rem;
+}
+
+#feels_like_info {
+  font-size: 0.8rem;
+}
+
+h1 {
+  font-size: 3rem;
+}

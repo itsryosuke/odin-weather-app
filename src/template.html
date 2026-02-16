@@ -3,8 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Template</title>
+    <title>Weather App</title>
 </head>
 <body>
+    <div id="container">
+        <h1>Weather App</h1>
+        <div id="weather_card">
+            <div id="weather_info">
+                <div id="location_info"></div>
+                <div id="temp_info"></div>
+                <div id="condition_info"></div>
+                <div id="feels_like_info"></div>
+            </div>
+            <button id="dialog_button">Get weather</button>
+            <dialog>
+                <form action="">
+                    <h2>Get weather for your location:</h2>
+                    <label for="location">
+                        <span class="input-title">LOCATION</span>
+                    </label>
+                    <input type="text" name="location" id="location" required>
+                    <label for="units">
+                        <span class="input-title">UNITS</span>
+                    </label>
+                    <select id="units" name="units">
+                        <option value="metric">EU</option>
+                        <option value="us">US</option>
+                        <option value="uk">UK</option>
+                    </select>
+                    <button type="submit">Get</button>
+                </form>
+            </dialog>
+        </div>
+    </div>
 </body>
 </html>
